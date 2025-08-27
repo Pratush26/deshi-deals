@@ -3,13 +3,14 @@ let cartContainer = document.getElementById("cart-container")
 let coupon = null;
 let clearCart = function () {
     cartContainer.innerHTML = '';
+    document.getElementById("total-price").innerText = '';
 }
 let purchase = function () {
     alert(`Your order of ${document.getElementById("total-price").innerText} TK is successfully submitted`)
     clearCart()
-    document.getElementById("total-price").innerText = ''
 }
 
+// event handlers
 document.querySelector("aside form>button").addEventListener("click", (e) => {
     e.preventDefault();
     if (document.querySelector("aside form>input").value.length == 6) {
