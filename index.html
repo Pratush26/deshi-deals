@@ -8,6 +8,7 @@
   <link rel="shortcut icon" href="./assets/logo.png" type="image/x-icon" />
   <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
 
@@ -61,9 +62,8 @@
                 রান্না করার স্টিক
               </h2>
               <p>⭐⭐⭐⭐</p>
-              <p class="text-gray-500">
-                <span>150.40</span> TK
-              </p>
+              <p class="text-gray-500"><span>150.40</span> TK </p>
+              <small class="hidden">2</small>
             </div>
             <button class="btn mx-auto my-5 bg-pink-500 text-white w-5/6">
               Add to Cart
@@ -77,6 +77,7 @@
               <h2 class="font-bold">থালা বাটি</h2>
               <p>⭐⭐⭐⭐</p>
               <p class="text-gray-500"><span>250.00</span> TK</p>
+              <small class="hidden">5</small>
             </div>
             <button class="btn mx-auto my-5 bg-pink-500 text-white w-5/6">
               Add to Cart
@@ -90,6 +91,7 @@
               <h2 class="font-bold">স্টিলের হাড়ি</h2>
               <p>⭐⭐⭐⭐</p>
               <p class="text-gray-500"><span>750.00</span> TK</p>
+              <small class="hidden">3</small>
             </div>
             <button class="btn mx-auto my-5 bg-pink-500 text-white w-5/6">
               Add to Cart
@@ -97,12 +99,12 @@
           </div>
         </section>
       </div>
-      <aside id="cart-box" class="order-1 sm:order-2">
+      <aside class="order-1 sm:order-2">
         <div class="bg-white p-5 rounded">
           <h2 class="font-bold mb-5">Have a Cupon</h2>
           <form action="" class="join">
             <input class="input join-item" placeholder="Enter coupon" />
-            <button class="btn join-item rounded-r-xl bg-pink-500 text-white">
+            <button type="submit" class="btn join-item rounded-r-xl bg-pink-500 text-white">
               Apply
             </button>
           </form>
@@ -110,13 +112,12 @@
         <section class="cart-box bg-white mt-10 p-5">
           <div class="flex items-center justify-between mb-4">
             <h2 class="font-bold">Cart</h2>
-            <button class="btn" id="btn-clear">Clear</button>
+            <button class="btn" onclick="clearCart()">Clear</button>
           </div>
           <div class="space-y-3" id="cart-container"></div>
           <div>
             <h2>Total Price: <span id="total-price">0</span> TK</h2>
-            <h2>Total Quantity: <span id="total-quantity">0</span> Items</h2>
-            <button class="btn bg-pink-500 text-white btn-block">
+            <button onclick="purchase()" class="btn bg-pink-500 text-white btn-block">
               Make Purchase
             </button>
           </div>
@@ -125,7 +126,7 @@
     </section>
   </main>
 
-  <script src="./script/index.js"></script>
+  <script src="./index.js"></script>
 </body>
 
 </html>
